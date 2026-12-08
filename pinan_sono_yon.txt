@@ -2,6 +2,8 @@
 # Heian yondan (Shotokan)
 # Pinan yondan (Wado-ryu, Shuri-te, Itosu Anko)
 
+In de 1966 versie van "What is Karate" van Mas Oyama zijn fotos waarin een waki gamae wordt uitgevoerd VOOR de juji gedan uke bij stap 3.
+
 1: Naar links |W|
 - Kokutsu dachi hidari # morote hikite migi terwijl je in draait
   - Haishu oi uchi-uke & Shuto gyaku jodan uke (morote)
@@ -26,8 +28,6 @@
 4: Naar voren |N|
 - Zenkutsu dachi migi
   - Seiken morote uchi-uke
-=> chudan tsuki: blokkeren met gyaku en uraken ganmen met oi.
-=> 3 & 4 mae geri migi, seiken oi tsuki hidari: juji uke, morote uke.
 
 5: Naar links |W|
 - Tsuruashi dachi hidari
