@@ -2,7 +2,7 @@
 """Export every page of a scanned PDF as a lossless PNG.
 
 Requires:  pip install pymupdf
-Usage:     python pdf_to_png.py "My Book.pdf"
+Usage:     python convert_to_images.py "My Book.pdf"
 """
 import argparse
 import math
